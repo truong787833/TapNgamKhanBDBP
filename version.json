@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "buildNumber": 1,
+  "apkUrl": "https://github.com/truong787833/TapNgamKhanBDBP/releases/download/v1.0.0/TapNgamKhanBDBP-v1.0.0.apk",
+  "releaseNotes": "Phiên bản đầu tiên v1.0.0: Tập Ngắm Khan & Đo Độ Ổn Định Tay Súng (SCATT) sử dụng Gyroscope + Thước thủy điện tử cảnh báo nghiêng > 2° + Vẽ vệt ngắm 3 màu (Xanh lá / Vàng 0.5s cuối / Đỏ lúc bóp cò) + Chẩn đoán giật cò."
+}
