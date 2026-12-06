@@ -1,9 +1,9 @@
 package vn.bdbp.scatt.model
 
 enum class SimDistance(val label: String, val halfSpanDeg: Float) {
-    M25("25m", 2.2f),
-    M50("50m", 1.35f),
-    M100("100m", 0.75f)
+    M25("25m", 4.0f),
+    M50("50m", 2.5f),
+    M100("100m", 1.5f)
 }
 
 enum class TriggerMode(val label: String) {

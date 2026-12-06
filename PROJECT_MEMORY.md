@@ -19,3 +19,4 @@
 
 ## 3. Nhật ký & Trạng thái
 - **2026-12-06:** Khởi tạo và hoàn thiện 100% dự án độc lập `TapNgamKhanBDBP` v1.0.0 (`BUILD SUCCESSFUL`, kiểm thử trực quan trên máy ảo Android `HocLieuSo_Test`, phát hành GitHub Release `v1.0.0`).
+- **2026-12-06 (v1.0.1 - Build 2):** Sửa `AimSensorEngine.kt` dùng phép chiếu Vector 3D chuẩn (`right0/up0/forward0`) thay cho `getAngleChange` để loại bỏ Gimbal Lock giúp tâm ngắm luôn quay về `(0,0)` chuẩn xác; điều chỉnh lại `SimDistance` (`25m=±4°`, `50m=±2.5°`, `100m=±1.5°`) và tăng độ nhạy bắt xung rung cò (`0.8..4.0 m/s²`).
