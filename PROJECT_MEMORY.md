@@ -20,3 +20,7 @@
 ## 3. Nhật ký & Trạng thái
 - **2026-12-06:** Khởi tạo và hoàn thiện 100% dự án độc lập `TapNgamKhanBDBP` v1.0.0 (`BUILD SUCCESSFUL`, kiểm thử trực quan trên máy ảo Android `HocLieuSo_Test`, phát hành GitHub Release `v1.0.0`).
 - **2026-12-06 (v1.0.1 - Build 2):** Sửa `AimSensorEngine.kt` dùng phép chiếu Vector 3D chuẩn (`right0/up0/forward0`) thay cho `getAngleChange` để loại bỏ Gimbal Lock giúp tâm ngắm luôn quay về `(0,0)` chuẩn xác; điều chỉnh lại `SimDistance` (`25m=±4°`, `50m=±2.5°`, `100m=±1.5°`) và tăng độ nhạy bắt xung rung cò (`0.8..4.0 m/s²`).
+- **2026-12-07 (v1.0.2 - Build 3):** Nâng cấp toàn bộ giao diện & chuyển động theo bộ quy chuẩn **Obsidian Emerald Glass** (`Theme.kt`, `Motion.kt`, `Dialogs.kt`, `ScattCanvas.kt`, `MainActivity.kt`):
+  - Tích hợp font `Be Vietnam Pro` nội bộ (`assets/fonts/*.ttf`, 100% offline), `tabular-nums` cho mọi bộ đếm/góc độ/điểm số.
+  - Bảng màu Obsidian Emerald Glass (`#070B09`, `#0F1613`, `#16201B`, `#10B981`, `#D4AF37`), quầng sáng Ambient Radial Glow, viền bắt sáng 1px, bo góc đồng tâm (`20dp / 14dp / 999dp`), lưới 8pt.
+  - Thanh điều hướng kính mờ nổi (`FloatingGlassNavbar`) có Sliding Active Indicator mượt mà, hiệu ứng chạm lún `tactileClickable` + Haptics, `StaggeredEntrance`. Giữ nguyên 100% logic cảm biến, phân tích, OTA và tên hàm sự kiện.

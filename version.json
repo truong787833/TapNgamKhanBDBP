@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "buildNumber": 2,
-  "apkUrl": "https://github.com/truong787833/TapNgamKhanBDBP/releases/download/v1.0.1/TapNgamKhanBDBP-v1.0.1.apk",
-  "releaseNotes": "Sửa lỗi v1.0.1: Thay thuật toán góc sang phép chiếu Vector 3D chống Gimbal Lock giúp tâm ngắm quay về (0,0) chính xác tuyệt đối; cân chỉnh độ nhạy thực tế (25m/50m/100m) dễ kiểm soát hơn và tăng độ nhạy bắt xung rung kim hỏa khi bóp cò."
+  "version": "1.0.2",
+  "buildNumber": 3,
+  "apkUrl": "https://github.com/truong787833/TapNgamKhanBDBP/releases/download/v1.0.2/TapNgamKhanBDBP-v1.0.2.apk",
+  "releaseNotes": "Nâng cấp giao diện v1.0.2 (Obsidian Emerald Glass): Bảng màu tối sâu xanh ngọc Biên Phòng, font nội bộ Be Vietnam Pro 100% offline, thanh điều hướng kính mờ nổi (Floating Glass Pill), hiệu ứng lò xo & phản hồi rung nhẹ (Haptics), giữ nguyên toàn bộ logic cảm biến và phân tích."
 }

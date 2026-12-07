@@ -57,10 +57,10 @@ fun Bia4ScattCanvas(
         fun pt(wx: Float, wy: Float) = Offset(wx * s, wy * s)
 
         // Dark tactical background
-        drawRect(Color(0xFF0F1712))
+        drawRect(Color(0xFF0A100D))
 
         // Bia số 4 silhouette
-        val silColor = Color(0xFF1F3824)
+        val silColor = Color(0xFF15291E)
         drawRoundRect(
             color = silColor,
             topLeft = pt(410f, 110f),
@@ -181,7 +181,7 @@ fun CantSpiritLevel(
 
         // Track
         drawRoundRect(
-            color = Color(0xFF1A291F),
+            color = Color(0xFF16201B),
             topLeft = Offset.Zero,
             size = size,
             cornerRadius = CornerRadius(14f, 14f)
@@ -190,7 +190,7 @@ fun CantSpiritLevel(
         // Safe zone (-2° to +2° out of -10°..+10° full scale)
         val safeHalfW = w * 0.2f
         drawRect(
-            color = Color(0xFF2E7D32).copy(alpha = 0.35f),
+            color = Color(0xFF10B981).copy(alpha = 0.28f),
             topLeft = Offset(w / 2f - safeHalfW, 2f),
             size = Size(safeHalfW * 2f, h - 4f)
         )
@@ -220,10 +220,10 @@ fun VibrationWaveform(
             .height(48.dp)
     ) {
         drawRoundRect(
-            color = Color(0xFF0B120D),
+            color = Color(0xFF0A100D),
             topLeft = Offset.Zero,
             size = size,
-            cornerRadius = CornerRadius(10f, 10f)
+            cornerRadius = CornerRadius(12f, 12f)
         )
         if (samples.size < 2) return@Canvas
 
