@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "buildNumber": 3,
-  "apkUrl": "https://github.com/truong787833/TapNgamKhanBDBP/releases/download/v1.0.2/TapNgamKhanBDBP-v1.0.2.apk",
-  "releaseNotes": "Nâng cấp giao diện v1.0.2 (Obsidian Emerald Glass): Bảng màu tối sâu xanh ngọc Biên Phòng, font nội bộ Be Vietnam Pro 100% offline, thanh điều hướng kính mờ nổi (Floating Glass Pill), hiệu ứng lò xo & phản hồi rung nhẹ (Haptics), giữ nguyên toàn bộ logic cảm biến và phân tích."
+  "version": "1.0.3",
+  "buildNumber": 4,
+  "apkUrl": "https://github.com/truong787833/TapNgamKhanBDBP/releases/download/v1.0.3/TapNgamKhanBDBP-v1.0.3.apk",
+  "releaseNotes": "Sửa lỗi hiển thị v1.0.3: Tách vùng thanh điều hướng đáy khỏi vùng cuộn và dùng nền đặc Obsidian Surface 1 cho viên thuốc điều hướng, không còn hiện tượng chữ/thanh trượt bị lọt phía sau hoặc dưới đáy khi cuộn."
 }

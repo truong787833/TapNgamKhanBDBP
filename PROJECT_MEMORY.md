@@ -24,3 +24,4 @@
   - Tích hợp font `Be Vietnam Pro` nội bộ (`assets/fonts/*.ttf`, 100% offline), `tabular-nums` cho mọi bộ đếm/góc độ/điểm số.
   - Bảng màu Obsidian Emerald Glass (`#070B09`, `#0F1613`, `#16201B`, `#10B981`, `#D4AF37`), quầng sáng Ambient Radial Glow, viền bắt sáng 1px, bo góc đồng tâm (`20dp / 14dp / 999dp`), lưới 8pt.
   - Thanh điều hướng kính mờ nổi (`FloatingGlassNavbar`) có Sliding Active Indicator mượt mà, hiệu ứng chạm lún `tactileClickable` + Haptics, `StaggeredEntrance`. Giữ nguyên 100% logic cảm biến, phân tích, OTA và tên hàm sự kiện.
+- **2026-12-07 (v1.0.3 - Build 4):** Sửa lỗi chồng lấn thanh điều hướng đáy (`MainActivity.kt`): chuyển `FloatingGlassNavbar` vào vùng đáy riêng bên dưới `Box(weight(1f))` với nền `BgCanvas` + `BgSurface1` đặc, loại bỏ hoàn toàn hiện tượng chữ/thanh trượt lọt phía sau hoặc bên dưới khi cuộn.

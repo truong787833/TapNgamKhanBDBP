@@ -215,27 +215,32 @@ fun ScattApp(vm: DryFireViewModel) {
                         }
                     )
                 }
+
+                // Snackbar phía trên thanh điều hướng
+                SnackbarHost(
+                    hostState = snackbarHostState,
+                    modifier = Modifier
+                        .align(Alignment.BottomCenter)
+                        .padding(bottom = 12.dp, start = 16.dp, end = 16.dp)
+                )
+            }
+
+            // Vùng đáy tách biệt hoàn toàn khỏi vùng cuộn để không bao giờ bị lọt chữ phía sau/dưới
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(ObsidianPalette.BgCanvas)
+            ) {
+                HorizontalDivider(thickness = 1.dp, color = ObsidianPalette.BorderSubtle)
+                FloatingGlassNavbar(
+                    selectedTab = selectedTab,
+                    onSelectTab = { selectedTab = it },
+                    modifier = Modifier
+                        .navigationBarsPadding()
+                        .padding(horizontal = 16.dp, vertical = 10.dp)
+                )
             }
         }
-
-        // Snackbar phía trên thanh điều hướng nổi
-        SnackbarHost(
-            hostState = snackbarHostState,
-            modifier = Modifier
-                .align(Alignment.BottomCenter)
-                .navigationBarsPadding()
-                .padding(bottom = 84.dp, start = 16.dp, end = 16.dp)
-        )
-
-        // Floating Glass Pill Navbar
-        FloatingGlassNavbar(
-            selectedTab = selectedTab,
-            onSelectTab = { selectedTab = it },
-            modifier = Modifier
-                .align(Alignment.BottomCenter)
-                .navigationBarsPadding()
-                .padding(horizontal = 16.dp, vertical = 12.dp)
-        )
     }
 
     if (showNameDialog) {
@@ -353,9 +358,9 @@ private fun FloatingGlassNavbar(
     Surface(
         modifier = modifier
             .fillMaxWidth()
-            .height(60.dp),
+            .height(58.dp),
         shape = RoundedCornerShape(ObsidianPalette.RadiusPill),
-        color = ObsidianPalette.BgGlass,
+        color = ObsidianPalette.BgSurface1,
         border = BorderStroke(1.dp, ObsidianPalette.BorderHighlight),
         shadowElevation = 0.dp
     ) {
@@ -453,7 +458,7 @@ private fun LiveAimingScreen(
         modifier = Modifier
             .fillMaxSize()
             .verticalScroll(rememberScrollState())
-            .padding(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 96.dp),
+            .padding(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         if (!uiState.hasSensor) {
@@ -962,7 +967,7 @@ private fun HistoryProgressScreen(
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 96.dp),
+        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         item {
